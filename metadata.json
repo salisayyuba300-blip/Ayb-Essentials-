@@ -1,0 +1,6 @@
+{
+  "name": "AYB Essentials",
+  "description": "Premium housewares, laptops, and computer accessories e-commerce homepage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
